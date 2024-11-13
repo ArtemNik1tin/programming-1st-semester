@@ -127,19 +127,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\Stack\stack.c" />
+    <ClCompile Include="..\Stack\testsForStack.c" />
     <ClCompile Include="main.c" />
     <ClCompile Include="postfixCalculator.c" />
-    <ClCompile Include="stack.c" />
     <ClCompile Include="testsForPostfixCalculator.c" />
-    <ClCompile Include="testsForStack.c" />
     <ClCompile Include="testsForUserInput.c" />
     <ClCompile Include="userInput.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\Stack\stack.h" />
+    <ClInclude Include="..\Stack\testsForStack.h" />
     <ClInclude Include="postfixCalculator.h" />
-    <ClInclude Include="stack.h" />
     <ClInclude Include="testsForPostfixCalculator.h" />
-    <ClInclude Include="testsForStack.h" />
     <ClInclude Include="testsForUserInput.h" />
     <ClInclude Include="userInput.h" />
   </ItemGroup>
