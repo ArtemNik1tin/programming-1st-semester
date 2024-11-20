@@ -19,18 +19,18 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\Stack\stack.c" />
+    <ClCompile Include="..\Stack\testsForStack.c" />
     <ClCompile Include="advancedBracketBalance.c" />
     <ClCompile Include="main.c" />
-    <ClCompile Include="stack.c" />
     <ClCompile Include="testsForAdvancedBracketBalance.c" />
-    <ClCompile Include="testsForStack.c" />
     <ClCompile Include="userInput.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\Stack\stack.h" />
+    <ClInclude Include="..\Stack\testsForStack.h" />
     <ClInclude Include="advancedBracketBalance.h" />
-    <ClInclude Include="stack.h" />
     <ClInclude Include="testsForAdvancedBracketBalance.h" />
-    <ClInclude Include="testsForStack.h" />
     <ClInclude Include="userInput.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
