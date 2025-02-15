@@ -15,10 +15,14 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+<<<<<<< HEAD:03-sorting/Sorting/Sorting.vcxproj.filters
     <ClCompile Include="main.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="searchTask.c">
+=======
+    <ClCompile Include="workingWithAFile.c">
+>>>>>>> 05-structures-modules-files:05-structures-modules-files/Phone-directory/phoneDirectory/phoneDirectory/phoneDirectory.vcxproj.filters
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="theMostCommonElementTask.c">
@@ -27,10 +31,27 @@
     <ClCompile Include="smartQSortTask.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="testsWorkingWithAFile.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="workingWithAFile.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+<<<<<<< HEAD:03-sorting/Sorting/Sorting.vcxproj.filters
     <ClInclude Include="headerFile.h">
       <Filter>Исходные файлы</Filter>
     </ClInclude>
+=======
+    <Text Include="phoneDatabase.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+>>>>>>> 05-structures-modules-files:05-structures-modules-files/Phone-directory/phoneDirectory/phoneDirectory/phoneDirectory.vcxproj.filters
   </ItemGroup>
 </Project>
